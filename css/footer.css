@@ -1,0 +1,298 @@
+/* =========================================================
+   LUXE GLOBAL FOOTER
+   File: css/footer.css
+   ========================================================= */
+
+/* =========================
+   Footer Main
+   ========================= */
+
+.luxe-footer {
+    margin-top: auto;
+
+    color: var(--luxe-text-secondary);
+    background-color: #eeefff;
+    border-top: 1px solid var(--luxe-border);
+}
+
+.luxe-footer-main {
+    padding-block: 4.5rem 3.5rem;
+}
+
+.luxe-footer-grid {
+    align-items: flex-start;
+}
+
+
+/* =========================
+   Footer Brand
+   ========================= */
+
+.luxe-footer-brand-column {
+    max-width: 340px;
+}
+
+.luxe-footer-logo {
+    display: inline-block;
+
+    margin-bottom: 1.15rem;
+
+    color: var(--luxe-primary);
+
+    font-family: var(--luxe-font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.06em;
+}
+
+.luxe-footer-logo:hover {
+    color: var(--luxe-primary-dark);
+}
+
+.luxe-footer-description {
+    max-width: 320px;
+    margin-bottom: 1.5rem;
+
+    color: var(--luxe-text-secondary);
+
+    font-size: var(--luxe-text-sm);
+    line-height: 1.7;
+}
+
+
+/* =========================
+   Social Links
+   ========================= */
+
+.luxe-footer-social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.luxe-footer-social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    color: var(--luxe-primary);
+    background-color: rgba(255, 255, 255, 0.72);
+
+    border: 1px solid rgba(109, 24, 232, 0.12);
+    border-radius: 50%;
+
+    font-size: 1rem;
+
+    transition:
+        color var(--luxe-transition-fast),
+        background-color var(--luxe-transition-fast),
+        border-color var(--luxe-transition-fast),
+        box-shadow var(--luxe-transition-fast),
+        transform var(--luxe-transition-fast);
+}
+
+.luxe-footer-social-link:hover {
+    color: var(--luxe-white);
+    background-color: var(--luxe-primary);
+    border-color: var(--luxe-primary);
+
+    box-shadow: 0 0.6rem 1.25rem rgba(109, 24, 232, 0.18);
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   Footer Navigation
+   ========================= */
+
+.luxe-footer-heading {
+    margin-bottom: 1.1rem;
+
+    color: var(--luxe-text);
+
+    font-family: var(--luxe-font-heading);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.luxe-footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.luxe-footer-link {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+
+    color: var(--luxe-text-secondary);
+
+    font-size: var(--luxe-text-sm);
+
+    transition:
+        color var(--luxe-transition-fast),
+        transform var(--luxe-transition-fast);
+}
+
+.luxe-footer-link:hover {
+    color: var(--luxe-primary);
+    transform: translateX(2px);
+}
+
+
+/* =========================
+   Payment Methods
+   ========================= */
+
+.luxe-footer-payment {
+    margin-top: 2rem;
+}
+
+.luxe-footer-payment-label {
+    display: block;
+
+    margin-bottom: 0.75rem;
+
+    color: var(--luxe-text-muted);
+
+    font-size: var(--luxe-text-xs);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.luxe-footer-payment-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.luxe-footer-payment-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 54px;
+    height: 34px;
+    padding-inline: 0.65rem;
+
+    color: var(--luxe-text-secondary);
+    background-color: rgba(255, 255, 255, 0.8);
+
+    border: 1px solid rgba(216, 207, 231, 0.8);
+    border-radius: var(--luxe-radius-sm);
+
+    font-size: 1.15rem;
+}
+
+
+/* =========================
+   Footer Bottom
+   ========================= */
+
+.luxe-footer-bottom {
+    padding-block: 1.4rem;
+
+    border-top: 1px solid rgba(216, 207, 231, 0.75);
+}
+
+.luxe-footer-bottom-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.luxe-footer-copyright {
+    margin: 0;
+
+    color: var(--luxe-text-muted);
+
+    font-size: var(--luxe-text-xs);
+}
+
+.luxe-footer-bottom-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.25rem;
+}
+
+.luxe-footer-bottom-link {
+    color: var(--luxe-text-muted);
+
+    font-size: var(--luxe-text-xs);
+}
+
+.luxe-footer-bottom-link:hover {
+    color: var(--luxe-primary);
+}
+
+
+/* =========================
+   Responsive Footer
+   ========================= */
+
+@media (max-width: 991.98px) {
+    .luxe-footer-main {
+        padding-block: 4rem 3rem;
+    }
+
+    .luxe-footer-brand-column {
+        max-width: 100%;
+    }
+
+    .luxe-footer-description {
+        max-width: 520px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .luxe-footer-main {
+        padding-block: 3.5rem 2.5rem;
+    }
+
+    .luxe-footer-heading {
+        margin-bottom: 0.9rem;
+    }
+
+    .luxe-footer-bottom-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .luxe-footer-bottom-links {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .luxe-footer-main {
+        padding-block: 3rem 2.25rem;
+    }
+
+    .luxe-footer-logo {
+        font-size: 1.65rem;
+    }
+
+    .luxe-footer-payment {
+        margin-top: 1.5rem;
+    }
+
+    .luxe-footer-bottom-links {
+        gap: 0.85rem 1rem;
+    }
+}

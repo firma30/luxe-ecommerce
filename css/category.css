@@ -1,0 +1,339 @@
+/* =========================================================
+   LUXE CATEGORY / LISTING PAGE
+   File: css/category.css
+   ========================================================= */
+
+.luxe-category-main {
+    overflow: hidden;
+    background-color: var(--luxe-background);
+}
+
+
+/* =========================
+   Breadcrumb
+   ========================= */
+
+.luxe-breadcrumb {
+    margin-bottom: 1.5rem;
+}
+
+.luxe-breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.luxe-breadcrumb li {
+    display: flex;
+    align-items: center;
+
+    color: var(--luxe-text-muted);
+
+    font-size: var(--luxe-text-xs);
+    font-weight: 500;
+}
+
+.luxe-breadcrumb li:not(:last-child)::after {
+    margin-inline: 0.6rem;
+
+    color: var(--luxe-border-strong);
+
+    content: "/";
+}
+
+.luxe-breadcrumb a {
+    color: var(--luxe-text-muted);
+}
+
+.luxe-breadcrumb a:hover {
+    color: var(--luxe-primary);
+}
+
+.luxe-breadcrumb li[aria-current="page"] {
+    color: var(--luxe-text);
+    font-weight: 600;
+}
+
+
+/* =========================
+   Category Page Header
+   ========================= */
+
+.luxe-category-header {
+    padding-block: 2.5rem 0;
+}
+
+.luxe-category-header-content {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+    padding-bottom: 2.25rem;
+
+    border-bottom: 1px solid var(--luxe-border);
+}
+
+.luxe-category-header-text h1 {
+    margin-bottom: 0.6rem;
+
+    font-size: clamp(2rem, 3.5vw, 3rem);
+}
+
+.luxe-category-header-text .luxe-lead {
+    margin-bottom: 0;
+    max-width: 560px;
+}
+
+.luxe-category-result-count {
+    flex-shrink: 0;
+
+    margin: 0;
+
+    color: var(--luxe-text-muted);
+
+    font-size: var(--luxe-text-sm);
+    white-space: nowrap;
+}
+
+.luxe-category-result-count strong {
+    color: var(--luxe-text);
+    font-weight: 700;
+}
+
+
+/* =========================
+   Responsive
+   ========================= */
+
+@media (max-width: 767.98px) {
+    .luxe-category-header {
+        padding-block: 2rem 0;
+    }
+
+    .luxe-category-header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+
+        padding-bottom: 1.75rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .luxe-category-header {
+        padding-block: 1.5rem 0;
+    }
+}
+
+/* =========================
+   Filter Sidebar
+   ========================= */
+
+.luxe-filter-sidebar {
+    --bs-offcanvas-width: min(320px, 88vw);
+
+    background-color: var(--luxe-surface);
+    border-right: 1px solid var(--luxe-border) !important;
+}
+
+.luxe-filter-offcanvas-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1rem 1.5rem;
+
+    background-color: rgba(255, 255, 255, 0.88);
+    border-bottom: 1px solid var(--luxe-border);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.luxe-filter-offcanvas-title {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.luxe-filter-body {
+    padding: 1.5rem;
+}
+
+.luxe-filter-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 1.5rem;
+}
+
+.luxe-filter-heading {
+    margin: 0;
+    font-size: 1.125rem;
+}
+
+.luxe-filter-clear {
+    padding: 0;
+
+    color: var(--luxe-primary);
+    background: none;
+    border: 0;
+
+    font-family: var(--luxe-font-body);
+    font-size: var(--luxe-text-sm);
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.luxe-filter-clear:hover {
+    color: var(--luxe-primary-dark);
+    text-decoration: underline;
+}
+
+/* Filter Groups */
+
+.luxe-filter-group {
+    padding-block: 1.25rem;
+
+    border-bottom: 1px solid var(--luxe-border);
+}
+
+.luxe-filter-group:first-of-type {
+    padding-top: 0;
+}
+
+.luxe-filter-group-plain {
+    display: flex;
+    align-items: center;
+}
+
+.luxe-filter-group-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: var(--luxe-text);
+
+    font-family: var(--luxe-font-heading);
+    font-size: var(--luxe-text-sm);
+    font-weight: 700;
+
+    cursor: pointer;
+
+    list-style: none;
+}
+
+.luxe-filter-group-title::-webkit-details-marker {
+    display: none;
+}
+
+.luxe-filter-group-icon {
+    color: var(--luxe-text-muted);
+    font-size: 0.8rem;
+
+    transition: transform var(--luxe-transition-fast);
+}
+
+details[open] > .luxe-filter-group-title .luxe-filter-group-icon {
+    transform: rotate(180deg);
+}
+
+.luxe-filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+
+    margin-top: 1.1rem;
+}
+
+/* Checkboxes / Radios */
+
+.luxe-filter-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+
+    color: var(--luxe-text-secondary);
+
+    font-size: var(--luxe-text-sm);
+
+    cursor: pointer;
+}
+
+.luxe-filter-checkbox input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+
+    accent-color: var(--luxe-primary);
+    cursor: pointer;
+}
+
+.luxe-filter-checkbox span:first-of-type {
+    flex-grow: 1;
+}
+
+.luxe-filter-checkbox:hover {
+    color: var(--luxe-text);
+}
+
+.luxe-filter-count {
+    color: var(--luxe-text-muted);
+    font-size: var(--luxe-text-xs);
+}
+
+.luxe-filter-apply {
+    margin-top: 1.75rem;
+}
+
+/* =========================
+   Mobile Filter Toolbar
+   ========================= */
+
+.luxe-category-toolbar {
+    margin-bottom: 1.5rem;
+}
+
+.luxe-filter-trigger {
+    width: 100%;
+}
+
+/* =========================
+   Responsive
+   ========================= */
+
+@media (min-width: 992px) {
+    .luxe-filter-sidebar {
+        position: static;
+        z-index: auto;
+
+        width: 100%;
+        height: auto;
+
+        visibility: visible;
+
+        background-color: transparent;
+        border-right: 0 !important;
+        box-shadow: none;
+        transform: none;
+        transition: none;
+    }
+
+    .luxe-filter-body {
+        padding: 0;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .luxe-filter-apply {
+        position: sticky;
+        bottom: -1.5rem;
+    }
+}

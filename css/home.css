@@ -1,0 +1,773 @@
+/* =========================================================
+   LUXE ELECTRONICS HOME PAGE
+   File: css/home.css
+   ========================================================= */
+
+.luxe-home-main {
+    overflow: hidden;
+    background-color: var(--luxe-background);
+}
+
+.luxe-home-section {
+    padding-block: 5.5rem;
+}
+
+.luxe-home-section-soft {
+    background-color: rgba(241, 235, 255, 0.42);
+}
+
+.luxe-home-kicker {
+    margin-bottom: 0.55rem;
+    color: var(--luxe-primary);
+    font-family: var(--luxe-font-heading);
+    font-size: var(--luxe-text-xs);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.luxe-home-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.luxe-home-section-heading h2 {
+    margin-bottom: 0;
+}
+
+.luxe-home-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+    color: var(--luxe-primary);
+    font-size: var(--luxe-text-sm);
+    font-weight: 600;
+}
+
+.luxe-home-text-link:hover {
+    gap: 0.7rem;
+}
+
+/* Hero */
+
+.luxe-home-hero {
+    padding-block: 2rem 1rem;
+}
+
+.luxe-home-hero-card {
+    position: relative;
+    min-height: clamp(520px, 67vw, 700px);
+    overflow: hidden;
+    border-radius: var(--luxe-radius-xl);
+    box-shadow: var(--luxe-shadow-md);
+}
+
+.luxe-home-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.luxe-home-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 13, 25, 0.84) 0%,
+            rgba(22, 16, 35, 0.52) 45%,
+            rgba(22, 16, 35, 0.1) 78%
+        );
+}
+
+.luxe-home-hero-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 680px;
+    min-height: inherit;
+    padding: clamp(2rem, 6vw, 5.5rem);
+    color: var(--luxe-white);
+}
+
+.luxe-home-hero-content .luxe-home-kicker {
+    color: #dfd1ff;
+}
+
+.luxe-home-hero-content h1 {
+    max-width: 680px;
+    margin-bottom: 1.25rem;
+    color: var(--luxe-white);
+    font-size: clamp(2.8rem, 6vw, 5.6rem);
+    letter-spacing: -0.055em;
+}
+
+.luxe-home-hero-content p:not(.luxe-home-kicker) {
+    max-width: 560px;
+    margin-bottom: 2rem;
+    color: rgba(255, 255, 255, 0.84);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.luxe-home-hero-note {
+    position: absolute;
+    right: 2rem;
+    bottom: 2rem;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.75rem 1rem;
+    color: var(--luxe-white);
+    background-color: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: var(--luxe-radius-pill);
+    font-size: var(--luxe-text-sm);
+    backdrop-filter: blur(12px);
+}
+
+/* Tech categories */
+
+.luxe-tech-category-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem;
+    min-height: 138px;
+    padding: 1.25rem;
+    color: var(--luxe-text);
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.98),
+            rgba(247, 243, 255, 0.95)
+        );
+    border: 1px solid var(--luxe-border);
+    border-radius: var(--luxe-radius-lg);
+    box-shadow: var(--luxe-shadow-sm);
+    transition:
+        transform var(--luxe-transition-base),
+        box-shadow var(--luxe-transition-base),
+        border-color var(--luxe-transition-base);
+}
+
+.luxe-tech-category-card:hover {
+    color: var(--luxe-text);
+    border-color: var(--luxe-primary-light);
+    box-shadow: var(--luxe-shadow-md);
+    transform: translateY(-4px);
+}
+
+.luxe-tech-category-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    color: var(--luxe-primary);
+    background-color: var(--luxe-primary-soft);
+    border-radius: 50%;
+    font-size: 1.3rem;
+}
+
+.luxe-tech-category-card strong,
+.luxe-tech-category-card small {
+    display: block;
+}
+
+.luxe-tech-category-card strong {
+    margin-bottom: 0.25rem;
+    font-family: var(--luxe-font-heading);
+    font-size: 1rem;
+}
+
+.luxe-tech-category-card small {
+    color: var(--luxe-text-muted);
+    font-size: var(--luxe-text-xs);
+}
+
+.luxe-tech-category-card > i {
+    color: var(--luxe-primary);
+    font-size: 0.9rem;
+}
+
+/* Product cards */
+
+.luxe-product-card {
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--luxe-white);
+    border: 1px solid var(--luxe-border);
+    border-radius: var(--luxe-radius-lg);
+    box-shadow: var(--luxe-shadow-sm);
+    transition:
+        transform var(--luxe-transition-base),
+        box-shadow var(--luxe-transition-base);
+}
+
+.luxe-product-card:hover {
+    box-shadow: var(--luxe-shadow-md);
+    transform: translateY(-5px);
+}
+
+.luxe-product-card-media {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 4.4;
+    overflow: hidden;
+    background-color: var(--luxe-primary-softer);
+}
+
+.luxe-product-card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 450ms ease;
+}
+
+.luxe-product-card:hover .luxe-product-card-media img {
+    transform: scale(1.035);
+}
+
+.luxe-product-card-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    padding: 0.4rem 0.65rem;
+    color: var(--luxe-white);
+    background-color: var(--luxe-primary);
+    border-radius: var(--luxe-radius-pill);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.luxe-product-card-body {
+    padding: 1.25rem;
+}
+
+.luxe-product-card-brand {
+    margin-bottom: 0.35rem;
+    color: var(--luxe-primary);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.luxe-product-card h3 {
+    margin-bottom: 0.45rem;
+    font-family: var(--luxe-font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.luxe-product-card h3 a {
+    color: var(--luxe-text);
+}
+
+.luxe-product-card h3 a:hover {
+    color: var(--luxe-primary);
+}
+
+.luxe-product-card-spec {
+    margin-bottom: 1rem;
+    color: var(--luxe-text-muted);
+    font-size: var(--luxe-text-xs);
+}
+
+.luxe-product-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.luxe-product-card-price {
+    color: var(--luxe-text);
+    font-weight: 700;
+}
+
+.luxe-product-card-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    color: var(--luxe-primary);
+    background-color: var(--luxe-primary-soft);
+    border-radius: 50%;
+}
+
+.luxe-product-card-action:hover {
+    color: var(--luxe-white);
+    background-color: var(--luxe-primary);
+}
+
+/* Promotional banner */
+
+.luxe-promo-banner {
+    position: relative;
+    min-height: 480px;
+    overflow: hidden;
+    border-radius: var(--luxe-radius-xl);
+    box-shadow: var(--luxe-shadow-md);
+}
+
+.luxe-promo-banner > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.luxe-promo-banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(18, 15, 28, 0.84),
+        rgba(22, 17, 34, 0.38) 62%,
+        rgba(22, 17, 34, 0.08)
+    );
+}
+
+.luxe-promo-banner-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 650px;
+    min-height: 480px;
+    padding: clamp(2rem, 5vw, 4.5rem);
+    color: var(--luxe-white);
+}
+
+.luxe-promo-banner-content .luxe-home-kicker {
+    color: #e3d7ff;
+}
+
+.luxe-promo-banner-content h2 {
+    margin-bottom: 1rem;
+    color: var(--luxe-white);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.luxe-promo-banner-content p:not(.luxe-home-kicker) {
+    max-width: 520px;
+    margin-bottom: 1.75rem;
+    color: rgba(255, 255, 255, 0.84);
+}
+
+.luxe-promo-banner-stat {
+    position: absolute;
+    right: 2rem;
+    bottom: 2rem;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 160px;
+    padding: 1rem 1.2rem;
+    color: var(--luxe-text);
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: var(--luxe-radius-lg);
+    backdrop-filter: blur(12px);
+}
+
+.luxe-promo-banner-stat strong {
+    color: var(--luxe-primary);
+    font-family: var(--luxe-font-heading);
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.luxe-promo-banner-stat span {
+    margin-top: 0.35rem;
+    color: var(--luxe-text-secondary);
+    font-size: var(--luxe-text-xs);
+}
+
+/* Compact products */
+
+.luxe-compact-product {
+    height: 100%;
+}
+
+.luxe-compact-product a {
+    display: block;
+    height: 100%;
+    padding: 0.65rem;
+    color: var(--luxe-text);
+    background-color: var(--luxe-white);
+    border: 1px solid var(--luxe-border);
+    border-radius: var(--luxe-radius-md);
+    transition:
+        transform var(--luxe-transition-base),
+        box-shadow var(--luxe-transition-base);
+}
+
+.luxe-compact-product a:hover {
+    color: var(--luxe-text);
+    box-shadow: var(--luxe-shadow-md);
+    transform: translateY(-4px);
+}
+
+.luxe-compact-product img {
+    width: 100%;
+    aspect-ratio: 1 / 1.05;
+    margin-bottom: 0.8rem;
+    object-fit: cover;
+    border-radius: calc(var(--luxe-radius-md) - 0.25rem);
+}
+
+.luxe-compact-product span,
+.luxe-compact-product strong {
+    display: block;
+}
+
+.luxe-compact-product span {
+    overflow: hidden;
+    color: var(--luxe-text-secondary);
+    font-size: var(--luxe-text-sm);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.luxe-compact-product strong {
+    margin-top: 0.2rem;
+    color: var(--luxe-primary);
+    font-size: var(--luxe-text-sm);
+}
+
+/* Brands */
+
+.luxe-home-brands {
+    padding-block: 1rem 5rem;
+}
+
+.luxe-home-brands h2 {
+    margin-bottom: 2rem;
+}
+
+.luxe-brand-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.luxe-brand-grid span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 72px;
+    padding: 1rem;
+    color: var(--luxe-text-secondary);
+    background-color: var(--luxe-white);
+    border: 1px solid var(--luxe-border);
+    border-radius: var(--luxe-radius-md);
+    font-family: var(--luxe-font-heading);
+    font-size: var(--luxe-text-sm);
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+/* Benefits */
+
+.luxe-home-benefits {
+    padding-block: 1rem 5rem;
+}
+
+.luxe-benefit-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    height: 100%;
+    padding: 1.35rem;
+    background-color: var(--luxe-white);
+    border: 1px solid var(--luxe-border);
+    border-radius: var(--luxe-radius-lg);
+}
+
+.luxe-benefit-card > i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    color: var(--luxe-primary);
+    background-color: var(--luxe-primary-soft);
+    border-radius: 50%;
+    font-size: 1.1rem;
+}
+
+.luxe-benefit-card h2 {
+    margin-bottom: 0.2rem;
+    font-family: var(--luxe-font-body);
+    font-size: var(--luxe-text-sm);
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.luxe-benefit-card p {
+    margin-bottom: 0;
+    color: var(--luxe-text-muted);
+    font-size: var(--luxe-text-xs);
+}
+
+/* Newsletter */
+
+.luxe-home-newsletter-section {
+    padding-top: 0;
+}
+
+.luxe-newsletter-card {
+    padding: clamp(2rem, 5vw, 4rem);
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(109, 24, 232, 0.13),
+            transparent 34%
+        ),
+        var(--luxe-white);
+    border: 1px solid var(--luxe-border);
+    border-radius: var(--luxe-radius-xl);
+    box-shadow: var(--luxe-shadow-sm);
+}
+
+.luxe-newsletter-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    margin-bottom: 1.25rem;
+    color: var(--luxe-primary);
+    background-color: var(--luxe-primary-soft);
+    border-radius: 50%;
+    font-size: 1.25rem;
+}
+
+.luxe-newsletter-card h2 {
+    max-width: 720px;
+    margin-inline: auto;
+    margin-bottom: 1rem;
+}
+
+.luxe-newsletter-copy {
+    max-width: 620px;
+    margin-inline: auto;
+    margin-bottom: 1.75rem;
+    color: var(--luxe-text-secondary);
+}
+
+.luxe-newsletter-form {
+    display: flex;
+    gap: 0.75rem;
+    max-width: 620px;
+    margin-inline: auto;
+}
+
+.luxe-newsletter-form input {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 50px;
+    padding: 0.75rem 1rem;
+    color: var(--luxe-text);
+    background-color: var(--luxe-primary-softer);
+    border: 1px solid var(--luxe-border-strong);
+    border-radius: var(--luxe-radius-md);
+    outline: none;
+}
+
+.luxe-newsletter-form input:focus {
+    background-color: var(--luxe-white);
+    border-color: var(--luxe-primary);
+    box-shadow: 0 0 0 0.25rem rgba(109, 24, 232, 0.1);
+}
+
+.luxe-newsletter-card small {
+    display: block;
+    margin-top: 1rem;
+    color: var(--luxe-text-muted);
+}
+
+/* Responsive */
+
+@media (max-width: 991.98px) {
+    .luxe-home-section {
+        padding-block: 4.5rem;
+    }
+
+    .luxe-home-hero-note {
+        display: none;
+    }
+
+    .luxe-brand-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767.98px) {
+    .luxe-home-section {
+        padding-block: 3.75rem;
+    }
+
+    .luxe-home-hero {
+        padding-block: 1rem;
+    }
+
+    .luxe-home-hero-card {
+        min-height: 590px;
+    }
+
+    .luxe-home-hero-overlay {
+        background: linear-gradient(
+            to top,
+            rgba(15, 13, 24, 0.86),
+            rgba(15, 13, 24, 0.14) 82%
+        );
+    }
+
+    .luxe-home-hero-content {
+        justify-content: flex-end;
+    }
+
+    .luxe-home-section-heading {
+        align-items: flex-start;
+    }
+
+    .luxe-promo-banner,
+    .luxe-promo-banner-content {
+        min-height: 520px;
+    }
+
+    .luxe-promo-banner-overlay {
+        background: linear-gradient(
+            to top,
+            rgba(21, 17, 31, 0.84),
+            rgba(21, 17, 31, 0.14) 80%
+        );
+    }
+
+    .luxe-promo-banner-content {
+        justify-content: flex-end;
+    }
+
+    .luxe-promo-banner-stat {
+        top: 1.25rem;
+        right: 1.25rem;
+        bottom: auto;
+    }
+
+    .luxe-home-benefits {
+        padding-bottom: 4rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .luxe-home-section {
+        padding-block: 3rem;
+    }
+
+    .luxe-home-section-heading {
+        margin-bottom: 1.5rem;
+    }
+
+    .luxe-home-section-heading .luxe-home-text-link {
+        display: none;
+    }
+
+    .luxe-home-hero-card {
+        min-height: 540px;
+        border-radius: var(--luxe-radius-lg);
+    }
+
+    .luxe-home-hero-content {
+        padding: 1.5rem;
+    }
+
+    .luxe-home-hero-content h1 {
+        font-size: clamp(2.35rem, 12vw, 3.3rem);
+    }
+
+    .luxe-home-hero-content .luxe-btn {
+        width: 100%;
+    }
+
+    .luxe-tech-category-card {
+        grid-template-columns: 1fr;
+        align-items: flex-start;
+        min-height: 175px;
+        padding: 1rem;
+    }
+
+    .luxe-tech-category-card > i {
+        display: none;
+    }
+
+    .luxe-product-card-body {
+        padding: 1rem;
+    }
+
+    .luxe-product-card h3 {
+        min-height: 2.5rem;
+        font-size: 0.9rem;
+    }
+
+    .luxe-product-card-action {
+        width: 34px;
+        height: 34px;
+    }
+
+    .luxe-promo-banner,
+    .luxe-promo-banner-content {
+        min-height: 500px;
+    }
+
+    .luxe-promo-banner-content {
+        padding: 1.5rem;
+    }
+
+    .luxe-promo-banner-content .luxe-btn {
+        width: 100%;
+    }
+
+    .luxe-compact-product span {
+        font-size: var(--luxe-text-xs);
+    }
+
+    .luxe-brand-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .luxe-benefit-card {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 1rem;
+    }
+
+    .luxe-newsletter-form {
+        flex-direction: column;
+    }
+
+    .luxe-newsletter-form .luxe-btn {
+        width: 100%;
+    }
+}
