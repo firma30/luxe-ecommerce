@@ -379,8 +379,8 @@
     max-width: min(360px, calc(100vw - 2rem));
     padding: 0.85rem 1.25rem;
 
-    color: #fff;
-    background-color: var(--luxe-text);
+    color: var(--luxe-white);
+    background-color: #171b2c;
     border-radius: 999px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
 

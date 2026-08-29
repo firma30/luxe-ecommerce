@@ -1,0 +1,145 @@
+/* =========================================================
+   LUXE LIGHT / DARK MODE
+   File: css/theme.css
+
+   Overrides the semantic tokens defined in :root (style.css)
+   when [data-theme="dark"] is set on <html> by js/theme.js.
+   --luxe-white is intentionally NOT overridden: it is used as
+   a literal "always white" text/icon color on colored surfaces
+   (buttons, badges), not as a surface token.
+   ========================================================= */
+
+:root,
+[data-theme="light"] {
+    color-scheme: light;
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    /* Brand colors (lightened for contrast on dark surfaces) */
+    --luxe-primary: #9d6cf2;
+    --luxe-primary-dark: #b98bff;
+    --luxe-primary-light: #c3a4f7;
+    --luxe-primary-soft: #2a2050;
+    --luxe-primary-softer: #221c3f;
+
+    /* Neutral colors */
+    --luxe-cream: #1c1832;
+    --luxe-background: #100e1c;
+    --luxe-surface: #191527;
+    --luxe-surface-muted: #221d38;
+
+    --luxe-text: #f2f0fb;
+    --luxe-text-secondary: #c2bfd4;
+    --luxe-text-muted: #8d89a3;
+
+    --luxe-border: #2d2848;
+    --luxe-border-strong: #3d3760;
+
+    /* Feedback colors */
+    --luxe-success: #3fcf8e;
+    --luxe-success-soft: #113224;
+
+    --luxe-warning: #f0a94a;
+    --luxe-warning-soft: #372608;
+
+    --luxe-danger: #f2606a;
+    --luxe-danger-soft: #391319;
+
+    /* Shadows (darker, lower-opacity glow reads better on dark surfaces) */
+    --luxe-shadow-sm: 0 0.25rem 1rem rgba(0, 0, 0, 0.35);
+    --luxe-shadow-md: 0 0.75rem 2rem rgba(0, 0, 0, 0.5);
+    --luxe-shadow-primary: 0 0.75rem 1.5rem rgba(157, 108, 242, 0.35);
+}
+
+html {
+    transition: background-color var(--luxe-transition-base);
+}
+
+body,
+.luxe-header,
+.luxe-navbar,
+.luxe-footer,
+.dropdown-menu,
+.offcanvas {
+    transition:
+        background-color var(--luxe-transition-base),
+        color var(--luxe-transition-base),
+        border-color var(--luxe-transition-base);
+}
+
+/* Known hardcoded exceptions that don't inherit the tokens above */
+[data-theme="dark"] .luxe-footer {
+    background-color: var(--luxe-surface-muted);
+}
+
+
+/* =========================
+   Theme Toggle Button
+   ========================= */
+
+.luxe-theme-toggle {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+    padding: 0;
+
+    color: var(--luxe-text-secondary);
+    background-color: transparent;
+
+    border: 1px solid var(--luxe-border);
+    border-radius: 50%;
+
+    font-size: 1.05rem;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        color var(--luxe-transition-fast),
+        background-color var(--luxe-transition-fast),
+        border-color var(--luxe-transition-fast),
+        transform var(--luxe-transition-fast);
+}
+
+.luxe-theme-toggle:hover {
+    color: var(--luxe-primary);
+    background-color: var(--luxe-primary-softer);
+    border-color: var(--luxe-primary);
+}
+
+.luxe-theme-toggle:active {
+    transform: scale(0.94);
+}
+
+.luxe-theme-icon {
+    position: absolute;
+
+    opacity: 0;
+    transform: scale(0.5) rotate(-45deg);
+
+    transition:
+        opacity var(--luxe-transition-base),
+        transform var(--luxe-transition-base);
+}
+
+.luxe-theme-icon-light {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+}
+
+[data-theme="dark"] .luxe-theme-icon-light {
+    opacity: 0;
+    transform: scale(0.5) rotate(45deg);
+}
+
+[data-theme="dark"] .luxe-theme-icon-dark {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+}

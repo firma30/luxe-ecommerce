@@ -24,6 +24,21 @@
     <link rel="stylesheet" href="../css/home.css">
     <link rel="stylesheet" href="../css/footer.css">
     <link rel="stylesheet" href="../css/cart.css">
+    <link rel="stylesheet" href="/css/theme.css">
+
+    <script>
+        (function () {
+            try {
+                var luxeTheme = localStorage.getItem("luxe-theme");
+                if (luxeTheme !== "light" && luxeTheme !== "dark") {
+                    luxeTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                }
+                document.documentElement.setAttribute("data-theme", luxeTheme);
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
 </head>
 
 <body>
@@ -38,6 +53,12 @@
                     <a class="luxe-navbar-icon-link" href="search-results.html" aria-label="Search products">
                         <i class="bi bi-search" aria-hidden="true"></i>
                     </a>
+
+                    <button class="luxe-navbar-icon-link luxe-theme-toggle" type="button" aria-label="Toggle dark mode"
+                        aria-pressed="false">
+                        <i class="bi bi-sun-fill luxe-theme-icon luxe-theme-icon-light" aria-hidden="true"></i>
+                        <i class="bi bi-moon-stars-fill luxe-theme-icon luxe-theme-icon-dark" aria-hidden="true"></i>
+                    </button>
 
                     <a class="luxe-navbar-icon-link luxe-navbar-bag-link" href="shopping-cart.html"
                         aria-label="Shopping bag with 0 items" aria-current="page">
@@ -83,6 +104,13 @@
                             <input class="luxe-navbar-search-input" id="desktop-search" name="query" type="search"
                                 placeholder="Search devices..." autocomplete="off">
                         </form>
+
+                        <button class="luxe-navbar-icon-link luxe-theme-toggle" type="button"
+                            aria-label="Toggle dark mode" aria-pressed="false">
+                            <i class="bi bi-sun-fill luxe-theme-icon luxe-theme-icon-light" aria-hidden="true"></i>
+                            <i class="bi bi-moon-stars-fill luxe-theme-icon luxe-theme-icon-dark"
+                                aria-hidden="true"></i>
+                        </button>
 
                         <a class="luxe-navbar-icon-link" href="wishlist.html" aria-label="Open wishlist">
                             <i class="bi bi-heart" aria-hidden="true"></i>
@@ -242,7 +270,8 @@
                         <div class="luxe-cart-empty d-none" id="luxeCartEmpty">
                             <i class="bi bi-bag-x luxe-cart-empty-icon" aria-hidden="true"></i>
                             <h2>Your bag is empty</h2>
-                            <p>Looks like you haven't added anything yet. Browse our collection to find something you'll love.</p>
+                            <p>Looks like you haven't added anything yet. Browse our collection to find something you'll
+                                love.</p>
                             <a class="luxe-btn luxe-btn-primary" href="category.html">
                                 Continue Shopping
                                 <i class="bi bi-arrow-right" aria-hidden="true"></i>
@@ -404,6 +433,8 @@
         crossorigin="anonymous"></script>
     <script src="../js/script.js"></script>
     <script src="../js/cart.js"></script>
+    
+    <script src="js/theme.js"> </script>
 </body>
 
 </html>

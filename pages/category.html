@@ -25,6 +25,21 @@
     <link rel="stylesheet" href="../css/footer.css">
     <link rel="stylesheet" href="../css/category.css">
     <link rel="stylesheet" href="../css/cart.css">
+    <link rel="stylesheet" href="/css/theme.css">
+
+    <script>
+        (function () {
+            try {
+                var luxeTheme = localStorage.getItem("luxe-theme");
+                if (luxeTheme !== "light" && luxeTheme !== "dark") {
+                    luxeTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                }
+                document.documentElement.setAttribute("data-theme", luxeTheme);
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
 </head>
 
 <body>
@@ -39,6 +54,12 @@
                     <a class="luxe-navbar-icon-link" href="search-results.html" aria-label="Search products">
                         <i class="bi bi-search" aria-hidden="true"></i>
                     </a>
+
+                    <button class="luxe-navbar-icon-link luxe-theme-toggle" type="button" aria-label="Toggle dark mode"
+                        aria-pressed="false">
+                        <i class="bi bi-sun-fill luxe-theme-icon luxe-theme-icon-light" aria-hidden="true"></i>
+                        <i class="bi bi-moon-stars-fill luxe-theme-icon luxe-theme-icon-dark" aria-hidden="true"></i>
+                    </button>
 
                     <a class="luxe-navbar-icon-link luxe-navbar-bag-link" href="shopping-cart.html"
                         aria-label="Shopping bag with 2 items">
@@ -62,10 +83,10 @@
                         </li>
                         <li class="nav-item">
                             <a class="nav-link luxe-navbar-link active" href="category.html" aria-current="page">
-                                Smartphones
+                                Category
                             </a>
                         </li>
-                        <li class="nav-item">
+                        <!-- <li class="nav-item">
                             <a class="nav-link luxe-navbar-link" href="category.html">
                                 Laptops
                             </a>
@@ -74,7 +95,7 @@
                             <a class="nav-link luxe-navbar-link" href="category.html">
                                 Accessories
                             </a>
-                        </li>
+                        </li> -->
                     </ul>
 
                     <div class="luxe-navbar-tools">
@@ -84,6 +105,13 @@
                             <input class="luxe-navbar-search-input" id="desktop-search" name="query" type="search"
                                 placeholder="Search devices..." autocomplete="off">
                         </form>
+
+                        <button class="luxe-navbar-icon-link luxe-theme-toggle" type="button"
+                            aria-label="Toggle dark mode" aria-pressed="false">
+                            <i class="bi bi-sun-fill luxe-theme-icon luxe-theme-icon-light" aria-hidden="true"></i>
+                            <i class="bi bi-moon-stars-fill luxe-theme-icon luxe-theme-icon-dark"
+                                aria-hidden="true"></i>
+                        </button>
 
                         <a class="luxe-navbar-icon-link" href="wishlist.html" aria-label="Open wishlist">
                             <i class="bi bi-heart" aria-hidden="true"></i>
@@ -254,7 +282,8 @@
                         <div class="offcanvas-body luxe-filter-body">
                             <div class="luxe-filter-top d-none d-lg-flex">
                                 <h2 class="luxe-filter-heading">Filters</h2>
-                                <button type="button" class="luxe-filter-clear" data-luxe-filter-clear>Clear all</button>
+                                <button type="button" class="luxe-filter-clear" data-luxe-filter-clear>Clear
+                                    all</button>
                             </div>
 
                             <!-- Category -->
@@ -530,6 +559,7 @@
     <script src="../js/script.js"></script>
     <script src="../js/cart.js"></script>
     <script src="../js/category.js"></script>
+    <script src="js/theme.js"> </script>
 </body>
 
 </html>

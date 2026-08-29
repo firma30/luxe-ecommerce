@@ -8,11 +8,11 @@
    ========================= */
 
 .luxe-footer {
-    margin-top: auto;
+    /* margin-top: auto; */
 
     color: var(--luxe-text-secondary);
-    background-color: #eeefff;
-    border-top: 1px solid var(--luxe-border);
+    /* background-color: var(--luxe-surface-muted);
+    border-top: 1px solid var(--luxe-border); */
 }
 
 .luxe-footer-main {
