@@ -162,6 +162,9 @@
 }
 
 .luxe-filter-body {
+    display: flex;
+    flex-direction: column;
+
     padding: 1.5rem;
 }
 
@@ -309,31 +312,27 @@ details[open] > .luxe-filter-group-title .luxe-filter-group-icon {
    Responsive
    ========================= */
 
-@media (min-width: 992px) {
-    .luxe-filter-sidebar {
-        position: static;
-        z-index: auto;
-
-        width: 100%;
-        height: auto;
-
-        visibility: visible;
-
-        background-color: transparent;
-        border-right: 0 !important;
-        box-shadow: none;
-        transform: none;
-        transition: none;
-    }
-
-    .luxe-filter-body {
-        padding: 0;
-    }
-}
-
 @media (max-width: 991.98px) {
     .luxe-filter-apply {
         position: sticky;
         bottom: -1.5rem;
     }
+}
+
+/* =========================
+   Empty Filter Results State
+   ========================= */
+
+.luxe-empty-state {
+    margin: 3rem 0;
+    padding: 2.5rem 1.5rem;
+
+    color: var(--luxe-text-muted);
+    text-align: center;
+
+    background-color: var(--luxe-surface);
+    border: 1px dashed var(--luxe-border-strong);
+    border-radius: 12px;
+
+    font-size: var(--luxe-text-sm);
 }

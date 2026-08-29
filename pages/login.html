@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign in to your LUXE account or create a new one to track orders, save your wishlist, and shop premium electronics.">
+    <meta name="theme-color" content="#6d18e8">
+
+    <title>Sign In or Create Account — LUXE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+    <!-- <header class="luxe-header">
+        <nav class="navbar navbar-expand-lg luxe-navbar" aria-label="Main navigation">
+            <div class="luxe-container luxe-navbar-container">
+                <a class="navbar-brand luxe-navbar-brand" href="../index.html" aria-label="LUXE home">
+                    LUXE
+                </a>
+
+                <div class="luxe-navbar-mobile-actions d-flex d-lg-none">
+                    <a class="luxe-navbar-icon-link" href="search-results.html" aria-label="Search products">
+                        <i class="bi bi-search" aria-hidden="true"></i>
+                    </a>
+
+                    <a class="luxe-navbar-icon-link luxe-navbar-bag-link" href="shopping-cart.html"
+                        aria-label="Shopping bag with 2 items">
+                        <i class="bi bi-bag" aria-hidden="true"></i>
+                        <span class="luxe-navbar-badge" aria-hidden="true">2</span>
+                    </a>
+
+                    <button class="luxe-navbar-menu-button" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#luxeMobileMenu" aria-controls="luxeMobileMenu"
+                        aria-label="Open navigation menu">
+                        <i class="bi bi-list" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse luxe-navbar-collapse">
+                    <ul class="navbar-nav luxe-navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link luxe-navbar-link" href="../index.html">
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxe-navbar-link" href="category.html">
+                                Smartphones
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxe-navbar-link" href="category.html">
+                                Laptops
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxe-navbar-link" href="category.html">
+                                Accessories
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div class="luxe-navbar-tools">
+                        <form class="luxe-navbar-search" role="search" action="search-results.html" method="get">
+                            <label class="visually-hidden" for="desktop-search">Search electronics</label>
+                            <i class="bi bi-search luxe-navbar-search-icon" aria-hidden="true"></i>
+                            <input class="luxe-navbar-search-input" id="desktop-search" name="query" type="search"
+                                placeholder="Search devices..." autocomplete="off">
+                        </form>
+
+                        <a class="luxe-navbar-icon-link" href="wishlist.html" aria-label="Open wishlist">
+                            <i class="bi bi-heart" aria-hidden="true"></i>
+                        </a>
+
+                        <a class="luxe-navbar-icon-link luxe-navbar-bag-link" href="shopping-cart.html"
+                            aria-label="Shopping bag with 2 items">
+                            <i class="bi bi-bag" aria-hidden="true"></i>
+                            <span class="luxe-navbar-badge" aria-hidden="true">2</span>
+                        </a>
+
+                        <a class="luxe-navbar-icon-link luxe-navbar-link active" href="login.html"
+                            aria-current="page" aria-label="Open account">
+                            <i class="bi bi-person" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header> -->
+
+    <div class="offcanvas offcanvas-end luxe-offcanvas" tabindex="-1" id="luxeMobileMenu"
+        aria-labelledby="luxeMobileMenuLabel">
+        <div class="offcanvas-header luxe-offcanvas-header">
+            <a class="luxe-offcanvas-brand" href="../index.html" id="luxeMobileMenuLabel">LUXE</a>
+
+            <button class="luxe-offcanvas-close" type="button" data-bs-dismiss="offcanvas"
+                aria-label="Close navigation menu">
+                <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <div class="offcanvas-body luxe-offcanvas-body">
+            <form class="luxe-mobile-search" role="search" action="search-results.html" method="get">
+                <label class="visually-hidden" for="mobile-search">Search electronics</label>
+                <i class="bi bi-search luxe-mobile-search-icon" aria-hidden="true"></i>
+                <input class="luxe-mobile-search-input" id="mobile-search" name="query" type="search"
+                    placeholder="Search devices..." autocomplete="off">
+                <button class="luxe-mobile-search-button" type="submit" aria-label="Submit search">
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
+            </form>
+
+            <nav aria-label="Mobile navigation">
+                <ul class="luxe-mobile-menu">
+                    <li>
+                        <a class="luxe-mobile-menu-link" href="../index.html">
+                            <span class="luxe-mobile-menu-icon"><i class="bi bi-house" aria-hidden="true"></i></span>
+                            <span>Home</span>
+                            <i class="bi bi-chevron-right luxe-mobile-menu-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="luxe-mobile-menu-link" href="category.html">
+                            <span class="luxe-mobile-menu-icon"><i class="bi bi-phone" aria-hidden="true"></i></span>
+                            <span>Smartphones</span>
+                            <i class="bi bi-chevron-right luxe-mobile-menu-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="luxe-mobile-menu-link" href="category.html">
+                            <span class="luxe-mobile-menu-icon"><i class="bi bi-laptop" aria-hidden="true"></i></span>
+                            <span>Laptops</span>
+                            <i class="bi bi-chevron-right luxe-mobile-menu-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="luxe-mobile-menu-link" href="category.html">
+                            <span class="luxe-mobile-menu-icon"><i class="bi bi-headphones"
+                                    aria-hidden="true"></i></span>
+                            <span>Audio</span>
+                            <i class="bi bi-chevron-right luxe-mobile-menu-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="luxe-mobile-menu-link" href="category.html">
+                            <span class="luxe-mobile-menu-icon"><i class="bi bi-smartwatch"
+                                    aria-hidden="true"></i></span>
+                            <span>Wearables</span>
+                            <i class="bi bi-chevron-right luxe-mobile-menu-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="luxe-mobile-divider"></div>
+
+            <nav aria-label="Account navigation">
+                <ul class="luxe-mobile-menu">
+                    <li>
+                        <a class="luxe-mobile-menu-link" href="wishlist.html">
+                            <span class="luxe-mobile-menu-icon"><i class="bi bi-heart" aria-hidden="true"></i></span>
+                            <span>Wishlist</span>
+                            <span class="luxe-mobile-menu-count">4</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="luxe-mobile-menu-link" href="shopping-cart.html">
+                            <span class="luxe-mobile-menu-icon"><i class="bi bi-bag" aria-hidden="true"></i></span>
+                            <span>Shopping Bag</span>
+                            <span class="luxe-mobile-menu-count">2</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="luxe-mobile-menu-link active" href="login.html" aria-current="page">
+                            <span class="luxe-mobile-menu-icon"><i class="bi bi-person" aria-hidden="true"></i></span>
+                            <span>Account</span>
+                            <i class="bi bi-chevron-right luxe-mobile-menu-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="luxe-offcanvas-footer">
+                <p>Premium technology for modern living.</p>
+                <a class="luxe-btn luxe-btn-primary w-100" href="category.html">
+                    Explore Devices
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <main class="luxe-auth-main">
+        <section class="luxe-auth-section" aria-labelledby="auth-title">
+            <div class="luxe-container">
+                <div class="luxe-auth-shell">
+
+                    <aside class="luxe-auth-visual" aria-hidden="true">
+                        <p class="luxe-auth-visual-eyebrow">Member access</p>
+                        <h2 class="luxe-auth-visual-title">Your universe of premium tech, one login away.</h2>
+                        <p class="luxe-auth-visual-copy">
+                            Track every order, keep a running wishlist, and unlock
+                            early access to new arrivals across LUXE.
+                        </p>
+
+                        <div class="luxe-orbit">
+                            <div class="luxe-orbit-ring luxe-orbit-ring-outer"></div>
+                            <div class="luxe-orbit-ring luxe-orbit-ring-inner"></div>
+
+                            <div class="luxe-orbit-core">
+                                <span>LUXE</span>
+                            </div>
+
+                            <div class="luxe-orbit-node luxe-orbit-node-1">
+                                <i class="bi bi-phone" aria-hidden="true"></i>
+                            </div>
+                            <div class="luxe-orbit-node luxe-orbit-node-2">
+                                <i class="bi bi-laptop" aria-hidden="true"></i>
+                            </div>
+                            <div class="luxe-orbit-node luxe-orbit-node-3">
+                                <i class="bi bi-headphones" aria-hidden="true"></i>
+                            </div>
+                            <div class="luxe-orbit-node luxe-orbit-node-4">
+                                <i class="bi bi-smartwatch" aria-hidden="true"></i>
+                            </div>
+                        </div>
+
+                        <div class="luxe-auth-stats">
+                            <div class="luxe-auth-stat">
+                                <strong>48K+</strong>
+                                <span>Members</span>
+                            </div>
+                            <div class="luxe-auth-stat">
+                                <strong>4.9</strong>
+                                <span>Average rating</span>
+                            </div>
+                            <div class="luxe-auth-stat">
+                                <strong>24h</strong>
+                                <span>Dispatch time</span>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <div class="luxe-auth-panel">
+                        <div class="luxe-auth-tabs" role="tablist" aria-label="Choose sign in or create account">
+                            <button class="luxe-auth-tab is-active" id="loginTabButton" type="button" role="tab"
+                                aria-selected="true" aria-controls="loginTabPanel" data-luxe-auth-tab="login">
+                                Sign In
+                            </button>
+                            <button class="luxe-auth-tab" id="signupTabButton" type="button" role="tab"
+                                aria-selected="false" aria-controls="signupTabPanel" data-luxe-auth-tab="signup">
+                                Create Account
+                            </button>
+                        </div>
+
+                        <div class="luxe-auth-panel-body">
+                            <div class="luxe-auth-tabpanel" id="loginTabPanel" role="tabpanel"
+                                aria-labelledby="loginTabButton" data-luxe-auth-panel="login">
+                                <p class="luxe-eyebrow">Welcome back</p>
+                                <h1 id="auth-title">Sign in to your account</h1>
+                                <p class="luxe-text-secondary luxe-auth-lead">
+                                    Enter your details to continue shopping.
+                                </p>
+
+                                <form class="luxe-auth-form" novalidate>
+                                    <div class="luxe-form-group">
+                                        <label class="luxe-form-label" for="login-email">Email address</label>
+                                        <input class="luxe-form-control" id="login-email" name="email" type="email"
+                                            placeholder="you@example.com" autocomplete="email" required>
+                                    </div>
+
+                                    <div class="luxe-form-group">
+                                        <label class="luxe-form-label" for="login-password">Password</label>
+                                        <div class="luxe-password-field">
+                                            <input class="luxe-form-control" id="login-password" name="password"
+                                                type="password" placeholder="Enter your password"
+                                                autocomplete="current-password" required>
+                                            <button class="luxe-password-toggle" type="button"
+                                                data-luxe-password-toggle="login-password"
+                                                aria-label="Show password" aria-pressed="false">
+                                                <i class="bi bi-eye" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="luxe-auth-row">
+                                        <label class="luxe-checkbox-field">
+                                            <input type="checkbox" id="login-remember" name="remember">
+                                            <span>Remember me</span>
+                                        </label>
+
+                                        <a class="luxe-auth-inline-link" href="#">Forgot password?</a>
+                                    </div>
+
+                                    <button class="luxe-btn luxe-btn-primary w-100" type="submit">
+                                        Sign In
+                                    </button>
+                                </form>
+
+                                <p class="luxe-auth-switch">
+                                    New to LUXE?
+                                    <button type="button" data-luxe-auth-switch="signup">Create an account</button>
+                                </p>
+                            </div>
+
+                            <div class="luxe-auth-tabpanel" id="signupTabPanel" role="tabpanel"
+                                aria-labelledby="signupTabButton" data-luxe-auth-panel="signup" hidden>
+                                <p class="luxe-eyebrow">Join LUXE</p>
+                                <h1>Create your account</h1>
+                                <p class="luxe-text-secondary luxe-auth-lead">
+                                    Set up your account to start shopping premium tech.
+                                </p>
+
+                                <form class="luxe-auth-form" novalidate>
+                                    <div class="luxe-form-group">
+                                        <label class="luxe-form-label" for="signup-name">Full name</label>
+                                        <input class="luxe-form-control" id="signup-name" name="name" type="text"
+                                            placeholder="Your full name" autocomplete="name" required>
+                                    </div>
+
+                                    <div class="luxe-form-group">
+                                        <label class="luxe-form-label" for="signup-email">Email address</label>
+                                        <input class="luxe-form-control" id="signup-email" name="email" type="email"
+                                            placeholder="you@example.com" autocomplete="email" required>
+                                    </div>
+
+                                    <div class="luxe-form-group">
+                                        <label class="luxe-form-label" for="signup-password">Password</label>
+                                        <div class="luxe-password-field">
+                                            <input class="luxe-form-control" id="signup-password" name="password"
+                                                type="password" placeholder="Create a password"
+                                                autocomplete="new-password" minlength="8" required>
+                                            <button class="luxe-password-toggle" type="button"
+                                                data-luxe-password-toggle="signup-password"
+                                                aria-label="Show password" aria-pressed="false">
+                                                <i class="bi bi-eye" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                        <small class="luxe-form-hint">Use at least 8 characters.</small>
+                                    </div>
+
+                                    <div class="luxe-form-group">
+                                        <label class="luxe-form-label" for="signup-confirm">Confirm password</label>
+                                        <input class="luxe-form-control" id="signup-confirm" name="confirmPassword"
+                                            type="password" placeholder="Re-enter your password"
+                                            autocomplete="new-password" minlength="8" required>
+                                    </div>
+
+                                    <label class="luxe-checkbox-field luxe-auth-terms">
+                                        <input type="checkbox" id="signup-terms" name="terms" required>
+                                        <span>I agree to the <a href="#">Terms of Service</a> and <a
+                                                href="#">Privacy Policy</a></span>
+                                    </label>
+
+                                    <button class="luxe-btn luxe-btn-primary w-100" type="submit">
+                                        Create Account
+                                    </button>
+                                </form>
+
+                                <p class="luxe-auth-switch">
+                                    Already have an account?
+                                    <button type="button" data-luxe-auth-switch="login">Sign in</button>
+                                </p>
+                            </div>
+
+                            <p class="luxe-auth-demo-note">
+                                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                                This is a front-end portfolio demo — forms use client-side validation only and
+                                are not connected to a server.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- <footer class="luxe-footer">
+        <div class="luxe-footer-main">
+            <div class="luxe-container">
+                <div class="row g-4 g-lg-5 luxe-footer-grid">
+                    <div class="col-12 col-lg-5">
+                        <div class="luxe-footer-brand-column">
+                            <a class="luxe-footer-logo" href="../index.html" aria-label="LUXE home">LUXE</a>
+
+                            <p class="luxe-footer-description">
+                                Premium electronics, intelligent accessories,
+                                and smart living products selected for modern life.
+                            </p>
+
+                            <div class="luxe-footer-social" aria-label="LUXE social media">
+                                <a class="luxe-footer-social-link" href="#" aria-label="Visit LUXE on Instagram">
+                                    <i class="bi bi-instagram" aria-hidden="true"></i>
+                                </a>
+                                <a class="luxe-footer-social-link" href="#" aria-label="Visit LUXE on YouTube">
+                                    <i class="bi bi-youtube" aria-hidden="true"></i>
+                                </a>
+                                <a class="luxe-footer-social-link" href="#" aria-label="Visit LUXE on TikTok">
+                                    <i class="bi bi-tiktok" aria-hidden="true"></i>
+                                </a>
+                                <a class="luxe-footer-social-link" href="#" aria-label="Contact LUXE by email">
+                                    <i class="bi bi-envelope" aria-hidden="true"></i>
+                                </a>
+                            </div>
+
+                            <div class="luxe-footer-payment">
+                                <span class="luxe-footer-payment-label">Secure payments</span>
+                                <div class="luxe-footer-payment-list" aria-label="Accepted payment methods">
+                                    <span class="luxe-footer-payment-item" title="Credit card">
+                                        <i class="bi bi-credit-card" aria-hidden="true"></i>
+                                    </span>
+                                    <span class="luxe-footer-payment-item" title="PayPal">
+                                        <i class="bi bi-paypal" aria-hidden="true"></i>
+                                    </span>
+                                    <span class="luxe-footer-payment-item" title="Digital wallet">
+                                        <i class="bi bi-wallet2" aria-hidden="true"></i>
+                                    </span>
+                                    <span class="luxe-footer-payment-item" title="Bank transfer">
+                                        <i class="bi bi-bank" aria-hidden="true"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <nav aria-labelledby="luxe-footer-shop">
+                            <h2 class="luxe-footer-heading" id="luxe-footer-shop">Shop</h2>
+                            <ul class="luxe-footer-links">
+                                <li><a class="luxe-footer-link" href="category.html">Smartphones</a></li>
+                                <li><a class="luxe-footer-link" href="category.html">Laptops</a></li>
+                                <li><a class="luxe-footer-link" href="category.html">Audio</a></li>
+                                <li><a class="luxe-footer-link" href="category.html">Accessories</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <nav aria-labelledby="luxe-footer-support">
+                            <h2 class="luxe-footer-heading" id="luxe-footer-support">Support</h2>
+                            <ul class="luxe-footer-links">
+                                <li><a class="luxe-footer-link" href="#">Contact Us</a></li>
+                                <li><a class="luxe-footer-link" href="#">Delivery</a></li>
+                                <li><a class="luxe-footer-link" href="#">Warranty</a></li>
+                                <li><a class="luxe-footer-link" href="order-history.html">Track Your Order</a>
+                                </li>
+                                <li><a class="luxe-footer-link" href="#">FAQ</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <nav aria-labelledby="luxe-footer-legal">
+                            <h2 class="luxe-footer-heading" id="luxe-footer-legal">Legal</h2>
+                            <ul class="luxe-footer-links">
+                                <li><a class="luxe-footer-link" href="#">Privacy Policy</a></li>
+                                <li><a class="luxe-footer-link" href="#">Terms of Service</a></li>
+                                <li><a class="luxe-footer-link" href="#">Cookie Settings</a></li>
+                                <li><a class="luxe-footer-link" href="#">Accessibility</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="luxe-footer-bottom">
+            <div class="luxe-container luxe-footer-bottom-content">
+                <p class="luxe-footer-copyright">© 2026 LUXE Technology. All rights reserved.</p>
+                <div class="luxe-footer-bottom-links">
+                    <a class="luxe-footer-bottom-link" href="#">Privacy</a>
+                    <a class="luxe-footer-bottom-link" href="#">Terms</a>
+                    <a class="luxe-footer-bottom-link" href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer> -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

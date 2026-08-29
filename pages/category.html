@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="../css/home.css">
     <link rel="stylesheet" href="../css/footer.css">
     <link rel="stylesheet" href="../css/category.css">
+    <link rel="stylesheet" href="../css/cart.css">
 </head>
 
 <body>
@@ -226,7 +227,7 @@
                     </div>
 
                     <p class="luxe-category-result-count">
-                        <strong>128</strong> products found
+                        <strong id="luxeResultCount">128</strong> products found
                     </p>
                 </div>
             </div>
@@ -237,8 +238,8 @@
                 <div class="row g-4 g-lg-5 luxe-category-layout">
 
                     <!-- Filter Sidebar (desktop: static column · mobile: offcanvas) -->
-                    <aside class="col-lg-3 luxe-filter-sidebar offcanvas offcanvas-start" tabindex="-1"
-                        id="luxeFilterOffcanvas" aria-labelledby="luxeFilterOffcanvasLabel">
+                    <aside class="col-lg-3 luxe-filter-sidebar offcanvas-lg offcanvas-start" tabindex="-1"
+                        id="luxeFilterOffcanvas" aria-labelledby="luxeFilterOffcanvasLabel" data-luxe-filter-form>
 
                         <div class="offcanvas-header luxe-filter-offcanvas-header">
                             <h2 class="offcanvas-title luxe-filter-offcanvas-title" id="luxeFilterOffcanvasLabel">
@@ -253,7 +254,7 @@
                         <div class="offcanvas-body luxe-filter-body">
                             <div class="luxe-filter-top d-none d-lg-flex">
                                 <h2 class="luxe-filter-heading">Filters</h2>
-                                <button type="button" class="luxe-filter-clear">Clear all</button>
+                                <button type="button" class="luxe-filter-clear" data-luxe-filter-clear>Clear all</button>
                             </div>
 
                             <!-- Category -->
@@ -265,34 +266,34 @@
                                     </summary>
                                     <div class="luxe-filter-options">
                                         <label class="luxe-filter-checkbox">
-                                            <input type="checkbox" name="category" value="smartphones" checked>
+                                            <input type="checkbox" name="category" value="smartphones">
                                             <span>Smartphones</span>
-                                            <span class="luxe-filter-count">42</span>
+                                            <span class="luxe-filter-count" data-count-for="smartphones">42</span>
                                         </label>
                                         <label class="luxe-filter-checkbox">
                                             <input type="checkbox" name="category" value="laptops">
                                             <span>Laptops &amp; Tablets</span>
-                                            <span class="luxe-filter-count">27</span>
+                                            <span class="luxe-filter-count" data-count-for="laptops">27</span>
                                         </label>
                                         <label class="luxe-filter-checkbox">
                                             <input type="checkbox" name="category" value="audio">
                                             <span>Audio</span>
-                                            <span class="luxe-filter-count">19</span>
+                                            <span class="luxe-filter-count" data-count-for="audio">19</span>
                                         </label>
                                         <label class="luxe-filter-checkbox">
                                             <input type="checkbox" name="category" value="wearables">
                                             <span>Wearables</span>
-                                            <span class="luxe-filter-count">15</span>
+                                            <span class="luxe-filter-count" data-count-for="wearables">15</span>
                                         </label>
                                         <label class="luxe-filter-checkbox">
                                             <input type="checkbox" name="category" value="smart-home">
                                             <span>Smart Home</span>
-                                            <span class="luxe-filter-count">12</span>
+                                            <span class="luxe-filter-count" data-count-for="smart-home">12</span>
                                         </label>
                                         <label class="luxe-filter-checkbox">
                                             <input type="checkbox" name="category" value="accessories">
                                             <span>Accessories</span>
-                                            <span class="luxe-filter-count">13</span>
+                                            <span class="luxe-filter-count" data-count-for="accessories">13</span>
                                         </label>
                                     </div>
                                 </details>
@@ -404,180 +405,13 @@
                             </button>
                         </div>
 
-                        <div class="row g-3 g-lg-4">
-                            <div class="col-6 col-lg-4">
-                                <article class="luxe-product-card">
-                                    <a class="luxe-product-card-media" href="product-detail.html">
-                                        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=900&q=85"
-                                            alt="Premium smartphone in a dark finish">
-                                        <span class="luxe-product-card-badge">New</span>
-                                    </a>
-                                    <div class="luxe-product-card-body">
-                                        <p class="luxe-product-card-brand">LUXE Mobile</p>
-                                        <h3><a href="product-detail.html">Apex Pro Smartphone</a></h3>
-                                        <p class="luxe-product-card-spec">256GB · 5G · OLED</p>
-                                        <div class="luxe-product-card-footer">
-                                            <span class="luxe-product-card-price">$1,099</span>
-                                            <a class="luxe-product-card-action" href="shopping-cart.html"
-                                                aria-label="Add Apex Pro Smartphone to bag">
-                                                <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
-
-                            <div class="col-6 col-lg-4">
-                                <article class="luxe-product-card">
-                                    <a class="luxe-product-card-media" href="product-detail.html">
-                                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
-                                            alt="Premium smartphone with dual camera">
-                                        <span class="luxe-product-card-badge">Popular</span>
-                                    </a>
-                                    <div class="luxe-product-card-body">
-                                        <p class="luxe-product-card-brand">LUXE Mobile</p>
-                                        <h3><a href="product-detail.html">Nova X Smartphone</a></h3>
-                                        <p class="luxe-product-card-spec">128GB · 5G · AMOLED</p>
-                                        <div class="luxe-product-card-footer">
-                                            <span class="luxe-product-card-price">$899</span>
-                                            <a class="luxe-product-card-action" href="shopping-cart.html"
-                                                aria-label="Add Nova X Smartphone to bag">
-                                                <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
-
-                            <div class="col-6 col-lg-4">
-                                <article class="luxe-product-card">
-                                    <a class="luxe-product-card-media" href="product-detail.html">
-                                        <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=900&q=85"
-                                            alt="Slim premium smartphone standing upright">
-                                    </a>
-                                    <div class="luxe-product-card-body">
-                                        <p class="luxe-product-card-brand">LUXE Mobile</p>
-                                        <h3><a href="product-detail.html">Aria Lite Smartphone</a></h3>
-                                        <p class="luxe-product-card-spec">128GB · 4G · LCD</p>
-                                        <div class="luxe-product-card-footer">
-                                            <span class="luxe-product-card-price">$549</span>
-                                            <a class="luxe-product-card-action" href="shopping-cart.html"
-                                                aria-label="Add Aria Lite Smartphone to bag">
-                                                <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
-
-                            <div class="col-6 col-lg-4">
-                                <article class="luxe-product-card">
-                                    <a class="luxe-product-card-media" href="product-detail.html">
-                                        <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=900&q=85"
-                                            alt="Foldable premium smartphone open display">
-                                        <span class="luxe-product-card-badge">New</span>
-                                    </a>
-                                    <div class="luxe-product-card-body">
-                                        <p class="luxe-product-card-brand">LUXE Mobile</p>
-                                        <h3><a href="product-detail.html">Fold Edge Smartphone</a></h3>
-                                        <p class="luxe-product-card-spec">512GB · 5G · Foldable</p>
-                                        <div class="luxe-product-card-footer">
-                                            <span class="luxe-product-card-price">$1,799</span>
-                                            <a class="luxe-product-card-action" href="shopping-cart.html"
-                                                aria-label="Add Fold Edge Smartphone to bag">
-                                                <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
-
-                            <div class="col-6 col-lg-4">
-                                <article class="luxe-product-card">
-                                    <a class="luxe-product-card-media" href="product-detail.html">
-                                        <img src="https://images.unsplash.com/photo-1598965675045-45c5e72c7d05?auto=format&fit=crop&w=900&q=85"
-                                            alt="Premium smartphone in soft matte color">
-                                    </a>
-                                    <div class="luxe-product-card-body">
-                                        <p class="luxe-product-card-brand">LUXE Mobile</p>
-                                        <h3><a href="product-detail.html">Halo Mini Smartphone</a></h3>
-                                        <p class="luxe-product-card-spec">128GB · 5G · Compact</p>
-                                        <div class="luxe-product-card-footer">
-                                            <span class="luxe-product-card-price">$699</span>
-                                            <a class="luxe-product-card-action" href="shopping-cart.html"
-                                                aria-label="Add Halo Mini Smartphone to bag">
-                                                <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
-
-                            <div class="col-6 col-lg-4">
-                                <article class="luxe-product-card">
-                                    <a class="luxe-product-card-media" href="product-detail.html">
-                                        <img src="https://images.unsplash.com/photo-1567581935884-3349723552ca?auto=format&fit=crop&w=900&q=85"
-                                            alt="Premium smartphone with triple camera setup">
-                                        <span class="luxe-product-card-badge">Sale</span>
-                                    </a>
-                                    <div class="luxe-product-card-body">
-                                        <p class="luxe-product-card-brand">LUXE Mobile</p>
-                                        <h3><a href="product-detail.html">Zenith Max Smartphone</a></h3>
-                                        <p class="luxe-product-card-spec">256GB · 5G · Triple Cam</p>
-                                        <div class="luxe-product-card-footer">
-                                            <span class="luxe-product-card-price">$1,249</span>
-                                            <a class="luxe-product-card-action" href="shopping-cart.html"
-                                                aria-label="Add Zenith Max Smartphone to bag">
-                                                <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
-
-                            <div class="col-6 col-lg-4">
-                                <article class="luxe-product-card">
-                                    <a class="luxe-product-card-media" href="product-detail.html">
-                                        <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&w=900&q=85"
-                                            alt="Premium rugged smartphone outdoors">
-                                    </a>
-                                    <div class="luxe-product-card-body">
-                                        <p class="luxe-product-card-brand">LUXE Mobile</p>
-                                        <h3><a href="product-detail.html">Terra Rugged Smartphone</a></h3>
-                                        <p class="luxe-product-card-spec">128GB · 5G · Rugged</p>
-                                        <div class="luxe-product-card-footer">
-                                            <span class="luxe-product-card-price">$799</span>
-                                            <a class="luxe-product-card-action" href="shopping-cart.html"
-                                                aria-label="Add Terra Rugged Smartphone to bag">
-                                                <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
-
-                            <div class="col-6 col-lg-4">
-                                <article class="luxe-product-card">
-                                    <a class="luxe-product-card-media" href="product-detail.html">
-                                        <img src="https://images.unsplash.com/photo-1616353071855-b6c4c62c0b0b?auto=format&fit=crop&w=900&q=85"
-                                            alt="Premium smartphone with vibrant display">
-                                        <span class="luxe-product-card-badge">New</span>
-                                    </a>
-                                    <div class="luxe-product-card-body">
-                                        <p class="luxe-product-card-brand">LUXE Mobile</p>
-                                        <h3><a href="product-detail.html">Prism S Smartphone</a></h3>
-                                        <p class="luxe-product-card-spec">256GB · 5G · 120Hz</p>
-                                        <div class="luxe-product-card-footer">
-                                            <span class="luxe-product-card-price">$949</span>
-                                            <a class="luxe-product-card-action" href="shopping-cart.html"
-                                                aria-label="Add Prism S Smartphone to bag">
-                                                <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
+                        <div class="row g-3 g-lg-4" id="luxeProductGrid">
+                            <!-- Product cards are rendered dynamically by js/category.js -->
                         </div>
+
+                        <p class="luxe-empty-state d-none" id="luxeEmptyState">
+                            No products match the selected filters. Try clearing a few filters.
+                        </p>
 
                         <!-- Pagination will be added in a following step -->
                     </div>
@@ -694,6 +528,8 @@
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
     <script src="../js/script.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/category.js"></script>
 </body>
 
 </html>
